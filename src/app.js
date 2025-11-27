@@ -2,7 +2,8 @@
 import express from "express"; // framework pour créer l'application web
 import cors from "cors";
 import morgan from "morgan";
-import authRoutes  from "./routes/auth.routes.js"
+import authRoutes  from "./routes/auth.routes.js";
+import demoRoutes from "./routes/demo.routes.js";
 //exemple import avec require
 // const express = require("express"); 
 
@@ -29,6 +30,9 @@ app.get("/test",(req, res)=>{
 })
 //route parent pour l'auth
 app.use('/api/auth', authRoutes);
+
+//route parent pour demo
+app.use("/api/demo", demoRoutes);
 
 //middleware qui gere les erreurs, capture tout type d'erreur et renvoi une response
 app.use((err, req, res, next)=>{
