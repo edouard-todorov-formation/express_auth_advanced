@@ -1,0 +1,11 @@
+#########################################################
+##### FICHIER QUI NE SERONT PAS TRANSFERE A GITHUB #####
+#######################################################
+
+.env
+# tout ce qui comprend .env.(...)
+.env.*
+
+node_modules/
+
+logs/
